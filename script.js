@@ -155,7 +155,6 @@
       </div>`).join('');
     return `
     <section class="section venues" id="dia-diem">
-      ${heading('Địa điểm tổ chức')}
       ${items}
     </section>`;
   }
