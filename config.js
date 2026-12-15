@@ -26,7 +26,7 @@ window.WEDDING = {
   },
 
   // Ngày giờ chính (dùng cho trang đầu, lịch và đếm ngược). Giữ đúng định dạng.
-  mainDate: '2026-12-06T11:30:00+07:00',
+  mainDate: '2026-12-27T11:30:00+07:00',
 
   quote: 'Hôn nhân là chuyện cả đời,\nYêu người vừa ý, cưới người mình thương.',
 
@@ -50,11 +50,11 @@ window.WEDDING = {
     // },
     {
       title: '',                                    // tên lễ, để '' thì không hiện (đang ẩn: Lễ Thành Hôn)
-      datetime: '2026-12-06T11:30:00+07:00',
-      place: 'Nhà hàng KIM CENTER',
-      address: 'Sảnh Grand Opera - Lầu 2\n628 Phạm Văn Thuận, Tam Hiệp, Đồng Nai',   // \n = xuống dòng
-      mapLink: 'https://share.google/10Ak2R8IGHMNXxBDa',
-      mapQuery: '628 Phạm Văn Thuận, Tam Hiệp, Biên Hòa, Đồng Nai',
+      datetime: '2026-12-27T11:30:00+07:00',
+      place: 'Tổ chức Tư gia',
+      address: '665 Tỉnh Lộ 768, Ấp Thái An, Xã Tân An, Tân An, Vĩnh Cửu, Đồng Nai 71000, Việt Nam',   // \n = xuống dòng
+      mapLink: 'https://www.google.com/maps/search/?api=1&query=11.062267303466797,106.93541717529297',
+      mapQuery: '11.062267303466797,106.93541717529297',
       side: 'all',                                  // hiện cho mọi khách
     },
   ],
